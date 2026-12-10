@@ -66,6 +66,8 @@ The dashboard includes KPI cards, interactive charts, slicers, and page navigati
 
 ## Dashboard Preview
 
+## Dashboard Preview
+
 ### Marketing Overview
 ![Marketing Overview](images/market_analysis.png)
 
