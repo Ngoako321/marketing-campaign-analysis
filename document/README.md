@@ -67,13 +67,13 @@ The dashboard includes KPI cards, interactive charts, slicers, and page navigati
 ## Dashboard Preview
 
 ### Marketing Overview
-![Marketing Overview](images/market analysis.png)
+![Marketing Overview](images/market_analysis.png)
 
 ### Customer Insights
-![Customer Insights](images/customer insight.png)
+![Customer Insights](images/customer_insight.png)
 
 ### Campaign Performance
-![Campaign Performance](images/campaign performance.png)
+![Campaign Performance](images/campaign_performance.png)
 
 ## Key Business Insights
 
